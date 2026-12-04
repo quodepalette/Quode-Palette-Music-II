@@ -1,8 +1,6 @@
 # Quode Palette Music - Windows
 
-The same app as the Android APK - Rust + Tauri 2, same logo, colors, screens and behavior - as a Windows desktop app
-that adapts to the window size, with a branded setup `.exe` built by `makensis`.
-
+A fast modern Windows music player.
 <table>
     <td width="50%" align="center">
       <a href="docs/Screenshot1.png"><img src="docs/Screenshot1.png" alt="Screenshot" width="100%"></a>
